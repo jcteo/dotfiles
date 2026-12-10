@@ -1,0 +1,3 @@
+alias ghprb="gh pr view --json headRefName --template '{{.headRefName}}'"
+alias vvv="echo \"NODE:\" && node --version && echo \"JAVA:\" && java -version && echo \"JAVA_HOME: $JAVA_HOME\""
+
